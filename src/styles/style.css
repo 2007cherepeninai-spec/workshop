@@ -3,6 +3,12 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: gtWalsheimPro, sans-serif;
+}
+
+@font-face {
+  font-family: "gtWalsheimPro";
+  src: url("../assets/fonts/GTWalsheimPro-Regular.woff2") format("woff2");
 }
 
 body {
@@ -11,11 +17,12 @@ body {
     --color-primary: #667eea;
     --color-blue: #3498db;
 
-    height: 100vh;
-    font-family: Arial, sans-serif;
+    min-height: 100vh;
     background: linear-gradient(var(--purple), var(--green));
     padding: 20px;
     color: white;
+    display: flex;
+    flex-direction: column;
 }
 
 h1 {
@@ -70,13 +77,14 @@ button:active {
     align-content: center;
     gap: 20px;
     max-width: 80vw;
-    margin: 0 auto;
+    margin: 0 auto 30px auto;
 }
 
 /* Стилизация первого template */
 .card {
     background: white;
     border-radius: 12px;
+    overflow: hidden;
     display: flex;
     min-height: 250px;
     position: relative;
@@ -221,6 +229,26 @@ form textarea {
     resize: vertical;
 }
 
+.footer {
+    background-color: white;
+    display: flex;
+    justify-content: end;
+    align-items: flex-start;
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: auto;
+}
+
+.footer__text {
+    color: var(--color-primary);
+    font-size: 18px;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.footer__text:hover {
+    opacity: 70%;
+}
 
 /* Стили для печати */
 @media print {
