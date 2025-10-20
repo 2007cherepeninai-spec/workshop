@@ -6,30 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Создаём карточки</title>
     <link rel="icon" type="image/x-icon" href="../assets/icon.svg" />
-    <link rel="stylesheet" href="../styles/style.css">
 </head>
 
 <body>
-    <header class="header">
-        <h1>Workshop: HTML, CSS, JavaScript</h1>
-        <p class="intro">Создаём карточки с фото и текстовыми блоками</p>
-        
-        <div class="buttons">
-            <button id="createBtn">
-                <img src="../assets/plus.svg" alt="plus icon" width="24" height="24">
-                <span>Создать карточку</span>
-            </button>
-            <button id="saveBtn">
-                <img src="../assets/save.svg" alt="save icon" width="24" height="24">
-                <span>Сохранить в PDF</span>
-            </button>
-        </div>
-    </header>
-
-    <main>
+    
+    <!-- Main - контейнер с будущими карточками и template для формирования карточек с помощью JS -->
+    <!-- <main>
         <div id="cards"></div>
         
-        <!-- Template для большой карточки -->
         <template id="cardTemplate">
             <div class="card">
                 <div class="card-left">
@@ -42,38 +26,18 @@
             </div>
         </template>
         
-        <!-- Template для маленького блока -->
         <template id="blockTemplate">
             <div class="block">
                 <h3></h3>
                 <p></p>
             </div>
         </template>
-        
-        <!-- Форма -->
-        <div id="modal">
-            <div class="modal-box">
-                <h3>Добавить элемент</h3>
-                <form>
-                    <input name="title" type="text" id="title" placeholder="Заголовок" required>
-                    <textarea name="desc" id="text" placeholder="Текст" required></textarea>
-                    <label for="color">Выберите цвет:</label>
-                    <input name="color" type="color" id="color" value="#3498db">
-                    <div class="form-buttons">
-                        <button type="submit">Добавить</button>
-                        <button>Отмена</button>
-                    </div>
-                </form>
-        
-            </div>
-        </div>
-    </main>
+    </main> -->
 
     <footer class="footer">
         <a href="https://t.me/styleruorg" class="footer__text">&copy; 2025, Воркшоп Стилеру</a>
     </footer>
 
-    <script src="../scripts/script.js"></script>
 </body>
 
 </html>
